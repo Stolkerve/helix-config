@@ -1,0 +1,20 @@
+theme = "onedark"
+
+[editor]
+line-number = "relative"
+mouse = true
+bufferline = "always"
+
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+select = "underline"
+
+[editor.file-picker]
+hidden = false
+ignore = true
+git-ignore = true
+
+[keys.normal]
+Win-s = ":write"
+Cmd-s = ":write"
